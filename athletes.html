@@ -1,27 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Athletes & Rankings - My Federation of Karate</title>
-  <meta name="description" content="National athlete rankings, profiles, and standings for Our Country karate.">
+  <title>Athletes & Rankings - Lake Region Economic Block-KA</title>
+  <meta name="description" content="National athlete rankings, profiles, and standings for LREB Region karate.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="images/Logo.jpeg">
 </head>
+
 <body>
 
   <!-- Top Bar -->
   <div class="top-bar">
     <div class="container">
       <div class="event-countdown">
-        <span class="event-name">🥋 National Karate Championship 2026 — Capital City, Our Country</span>
+        <span class="event-name">🥋 National Karate Championship 2026 — Kisumu, LREB Region</span>
         <div class="countdown-units">
-          <div class="countdown-unit"><span class="number" id="countdown-days">00</span><span class="label">Days</span></div>
-          <div class="countdown-unit"><span class="number" id="countdown-hours">00</span><span class="label">Hours</span></div>
-          <div class="countdown-unit"><span class="number" id="countdown-mins">00</span><span class="label">Mins</span></div>
-          <div class="countdown-unit"><span class="number" id="countdown-secs">00</span><span class="label">Secs</span></div>
+          <div class="countdown-unit"><span class="number" id="countdown-days">00</span><span class="label">Days</span>
+          </div>
+          <div class="countdown-unit"><span class="number" id="countdown-hours">00</span><span
+              class="label">Hours</span></div>
+          <div class="countdown-unit"><span class="number" id="countdown-mins">00</span><span class="label">Mins</span>
+          </div>
+          <div class="countdown-unit"><span class="number" id="countdown-secs">00</span><span class="label">Secs</span>
+          </div>
         </div>
       </div>
     </div>
@@ -32,10 +41,11 @@
     <div class="container">
       <nav class="nav-wrapper">
         <a href="index.html" class="logo">
-          <div class="logo-icon">MF</div>
+          <img src="images/Logo.jpeg" alt="LREB-KA Logo" class="logo-icon-img"
+            style="height: 85px; width: auto; border-radius: 0; object-fit: contain; margin-right: 15px;">
           <div class="logo-text">
-            <span class="name">MF</span>
-            <span class="subtitle">My Federation of Karate</span>
+            <span class="name">LREB-KA</span>
+            <span class="subtitle">Lake Region Economic Block-KA</span>
           </div>
         </a>
         <div class="nav-menu">
@@ -59,7 +69,22 @@
 
   <!-- Page Banner -->
   <section class="page-banner">
-    <div class="container">
+    <div class="heroSlider" style="background: none;">
+      <div class="heroSlide active">
+        <img src="images/Athelete%20section/team%20athelet.jpeg" class="heroMedia" alt="Team Athletes">
+      </div>
+      <div class="heroSlide">
+        <img src="images/Athelete%20section/thomas%20sankara.jpeg" class="heroMedia" alt="Thomas Sankara">
+      </div>
+      <div class="heroSlide">
+        <img src="images/Athelete%20section/calvin.jpeg" class="heroMedia" alt="Calvin">
+      </div>
+      <div class="heroSlide">
+        <img src="images/Athelete%20section/Evans%20boy%20boy.jpeg" class="heroMedia" alt="Evans Boy Boy">
+      </div>
+    </div>
+    <div class="hero-overlay" style="z-index: 1;"></div>
+    <div class="container" style="position: relative; z-index: 2;">
       <h1>Athletes & Rankings</h1>
       <p class="breadcrumb"><a href="index.html">Home</a> / Athletes</p>
     </div>
@@ -70,14 +95,15 @@
     <div class="container">
       <div class="section-header fade-in">
         <h2>Featured Athletes</h2>
-        <p>Meet Our Country's top karate athletes</p>
+        <p>Meet LREB Region's top karate athletes</p>
       </div>
 
       <div class="athletes-grid">
         <div class="athlete-card fade-in">
-          <div class="athlete-card-top">
-            <div class="avatar">JM</div>
-            <h3>Alex Thompson</h3>
+          <div class="athlete-card-top"
+            style="background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.1)), url('images/Athelete%20section/thomas%20sankara.jpeg') center top / cover no-repeat; padding-top: 70px;">
+            <div class="avatar" style="display: none;"></div>
+            <h3>Thomas Sankara</h3>
             <p class="category">Kumite -75kg · Senior</p>
           </div>
           <div class="athlete-card-stats">
@@ -87,14 +113,15 @@
           </div>
           <div class="athlete-card-bottom">
             <span class="ranking-badge">🏅 Rank #1</span>
-            <span>Capital City Karate Club</span>
+            <span>Kisumu Karate Club</span>
           </div>
         </div>
 
         <div class="athlete-card fade-in">
-          <div class="athlete-card-top">
-            <div class="avatar">EN</div>
-            <h3>Daniel Vaati</h3>
+          <div class="athlete-card-top"
+            style="background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.1)), url('images/Athelete%20section/calvin.jpeg') center 30% / cover no-repeat; padding-top: 70px;">
+            <div class="avatar" style="display: none;"></div>
+            <h3>Calvin Series</h3>
             <p class="category">Kumite -67kg · Senior</p>
           </div>
           <div class="athlete-card-stats">
@@ -104,14 +131,14 @@
           </div>
           <div class="athlete-card-bottom">
             <span class="ranking-badge">🏅 Rank #2</span>
-            <span>Coastal City Dojo</span>
+            <span>Homa Bay Dojo</span>
           </div>
         </div>
 
         <div class="athlete-card fade-in">
           <div class="athlete-card-top" style="background: linear-gradient(135deg, #e30613, #b30510);">
-            <div class="avatar">GU</div>
-            <h3>Sarah Johnson</h3>
+            <div class="avatar">AN</div>
+            <h3>Akinyi Ndolo</h3>
             <p class="category">Kumite -61kg · Women Senior</p>
           </div>
           <div class="athlete-card-stats">
@@ -121,14 +148,15 @@
           </div>
           <div class="athlete-card-bottom">
             <span class="ranking-badge">🏅 Rank #1 (W)</span>
-            <span>Central City Karate Academy</span>
+            <span>Kakamega Karate Academy</span>
           </div>
         </div>
 
         <div class="athlete-card fade-in">
-          <div class="athlete-card-top" style="background: linear-gradient(135deg, #28a745, #1e7e34);">
-            <div class="avatar">PH</div>
-            <h3>Michael Chen</h3>
+          <div class="athlete-card-top"
+            style="background: linear-gradient(to top, rgba(0,0,0,0.9), rgba(0,0,0,0.1)), url('images/Athelete%20section/team%20athelet.jpeg') center top / cover no-repeat; padding-top: 70px;">
+            <div class="avatar" style="display: none;"></div>
+            <h3>Collines Otieno</h3>
             <p class="category">Kata Individual · Senior</p>
           </div>
           <div class="athlete-card-stats">
@@ -138,14 +166,14 @@
           </div>
           <div class="athlete-card-bottom">
             <span class="ranking-badge">🏅 Rank #1 Kata</span>
-            <span>Western City Warriors</span>
+            <span>Bungoma Warriors</span>
           </div>
         </div>
 
         <div class="athlete-card fade-in">
           <div class="athlete-card-top" style="background: linear-gradient(135deg, #e30613, #b30510);">
-            <div class="avatar">DN</div>
-            <h3>Emma Williams</h3>
+            <div class="avatar">NN</div>
+            <h3>Nekesa Nanjala</h3>
             <p class="category">Kumite -55kg · Women Senior</p>
           </div>
           <div class="athlete-card-stats">
@@ -155,14 +183,14 @@
           </div>
           <div class="athlete-card-bottom">
             <span class="ranking-badge">🏅 Rank #2 (W)</span>
-            <span>Capital City Karate Club</span>
+            <span>Kisumu Karate Club</span>
           </div>
         </div>
 
         <div class="athlete-card fade-in">
           <div class="athlete-card-top">
-            <div class="avatar">SN</div>
-            <h3>Samuel Turner</h3>
+            <div class="avatar">JS</div>
+            <h3>Jared Samba</h3>
             <p class="category">Kumite -84kg · Senior</p>
           </div>
           <div class="athlete-card-stats">
@@ -184,7 +212,7 @@
     <div class="container">
       <div class="section-header fade-in">
         <h2>National Rankings 2026</h2>
-        <p>Official MF national rankings — updated March 2026</p>
+        <p>Official LREB-KA national rankings — updated March 2026</p>
       </div>
 
       <div class="events-tabs ranking-tabs">
@@ -199,19 +227,139 @@
         <div class="ranking-section">
           <table class="ranking-table">
             <thead>
-              <tr><th>Rank</th><th>Athlete</th><th>Category</th><th>Club</th><th>Province</th><th>Points</th></tr>
+              <tr>
+                <th>Rank</th>
+                <th>Athlete</th>
+                <th>Category</th>
+                <th>Club</th>
+                <th>Province</th>
+                <th>Points</th>
+              </tr>
             </thead>
             <tbody>
-              <tr><td><span class="rank rank-1">1</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">JM</div>Alex Thompson</div></td><td>-75kg</td><td>Capital City Karate Club</td><td>Capital City</td><td><strong>2,450</strong></td></tr>
-              <tr><td><span class="rank rank-2">2</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">EN</div>Daniel Vaati</div></td><td>-67kg</td><td>Coastal City Dojo</td><td>Northern</td><td><strong>2,180</strong></td></tr>
-              <tr><td><span class="rank rank-3">3</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">SN</div>Samuel Turner</div></td><td>-84kg</td><td>City Fighters</td><td>Capital City</td><td><strong>1,950</strong></td></tr>
-              <tr><td><span class="rank">4</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">JN</div>Jack Newman</div></td><td>-60kg</td><td>Central City Karate Academy</td><td>Southern</td><td><strong>1,820</strong></td></tr>
-              <tr><td><span class="rank">5</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">AM</div>Adam Morgan</div></td><td>-75kg</td><td>Western City Warriors</td><td>Western</td><td><strong>1,690</strong></td></tr>
-              <tr><td><span class="rank">6</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">FU</div>Felix Underwood</div></td><td>+84kg</td><td>Eastern Lions</td><td>Eastern</td><td><strong>1,580</strong></td></tr>
-              <tr><td><span class="rank">7</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">OB</div>Oliver Blake</div></td><td>-67kg</td><td>Capital City Karate Club</td><td>Capital City</td><td><strong>1,450</strong></td></tr>
-              <tr><td><span class="rank">8</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">CM</div>Clement Myers</div></td><td>-60kg</td><td>Coastal City Dojo</td><td>Northern</td><td><strong>1,380</strong></td></tr>
-              <tr><td><span class="rank">9</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">BH</div>Bruce Hamilton</div></td><td>-84kg</td><td>Western City Warriors</td><td>Western</td><td><strong>1,250</strong></td></tr>
-              <tr><td><span class="rank">10</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">TM</div>Terry Mitchell</div></td><td>-75kg</td><td>United Karate</td><td>Eastern</td><td><strong>1,180</strong></td></tr>
+              <tr>
+                <td><span class="rank rank-1">1</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">TS</div>Thomas Sankara
+                  </div>
+                </td>
+                <td>-75kg</td>
+                <td>Kisumu Karate Club</td>
+                <td>Kisumu</td>
+                <td><strong>2,450</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-2">2</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">CS</div>Calvin Series
+                  </div>
+                </td>
+                <td>-67kg</td>
+                <td>Homa Bay Dojo</td>
+                <td>Northern</td>
+                <td><strong>2,180</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-3">3</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">JS</div>Jared Samba
+                  </div>
+                </td>
+                <td>-84kg</td>
+                <td>City Fighters</td>
+                <td>Kisumu</td>
+                <td><strong>1,950</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">4</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar" style="overflow: hidden; background: transparent;"><img
+                        src="images/Athelete%20section/Evans%20boy%20boy.jpeg"
+                        style="width: 100%; height: 100%; object-fit: cover; object-position: top center; border-radius: 50%;">
+                    </div>Evans boy boy
+                  </div>
+                </td>
+                <td>-60kg</td>
+                <td>Kakamega Karate Academy</td>
+                <td>Southern</td>
+                <td><strong>1,820</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">5</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">AM</div>Wanyama Wafula
+                  </div>
+                </td>
+                <td>-75kg</td>
+                <td>Bungoma Warriors</td>
+                <td>Western</td>
+                <td><strong>1,690</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">6</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">FU</div>Muliro Masinde
+                  </div>
+                </td>
+                <td>+84kg</td>
+                <td>Eastern Lions</td>
+                <td>Eastern</td>
+                <td><strong>1,580</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">7</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">OB</div>Nyandoro Ochieng
+                  </div>
+                </td>
+                <td>-67kg</td>
+                <td>Kisumu Karate Club</td>
+                <td>Kisumu</td>
+                <td><strong>1,450</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">8</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">CM</div>Odhiambo Okoth
+                  </div>
+                </td>
+                <td>-60kg</td>
+                <td>Homa Bay Dojo</td>
+                <td>Northern</td>
+                <td><strong>1,380</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">9</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">BH</div>Wamalwa Khasakhala
+                  </div>
+                </td>
+                <td>-84kg</td>
+                <td>Bungoma Warriors</td>
+                <td>Western</td>
+                <td><strong>1,250</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">10</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">TM</div>Makokha Wanjala
+                  </div>
+                </td>
+                <td>-75kg</td>
+                <td>United Karate</td>
+                <td>Eastern</td>
+                <td><strong>1,180</strong></td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -222,14 +370,76 @@
         <div class="ranking-section">
           <table class="ranking-table">
             <thead>
-              <tr><th>Rank</th><th>Athlete</th><th>Category</th><th>Club</th><th>Province</th><th>Points</th></tr>
+              <tr>
+                <th>Rank</th>
+                <th>Athlete</th>
+                <th>Category</th>
+                <th>Club</th>
+                <th>Province</th>
+                <th>Points</th>
+              </tr>
             </thead>
             <tbody>
-              <tr><td><span class="rank rank-1">1</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">GU</div>Sarah Johnson</div></td><td>-61kg</td><td>Central City Karate Academy</td><td>Southern</td><td><strong>2,050</strong></td></tr>
-              <tr><td><span class="rank rank-2">2</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">DN</div>Emma Williams</div></td><td>-55kg</td><td>Capital City Karate Club</td><td>Capital City</td><td><strong>1,780</strong></td></tr>
-              <tr><td><span class="rank rank-3">3</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">JM</div>Jane Murray</div></td><td>-68kg</td><td>City Fighters</td><td>Capital City</td><td><strong>1,620</strong></td></tr>
-              <tr><td><span class="rank">4</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">CU</div>Carly Underwood</div></td><td>-50kg</td><td>Coastal City Dojo</td><td>Northern</td><td><strong>1,480</strong></td></tr>
-              <tr><td><span class="rank">5</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">AN</div>Angela Nichols</div></td><td>+68kg</td><td>Western City Warriors</td><td>Western</td><td><strong>1,350</strong></td></tr>
+              <tr>
+                <td><span class="rank rank-1">1</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">AN</div>Akinyi Ndolo
+                  </div>
+                </td>
+                <td>-61kg</td>
+                <td>Kakamega Karate Academy</td>
+                <td>Southern</td>
+                <td><strong>2,050</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-2">2</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">NN</div>Nekesa Nanjala
+                  </div>
+                </td>
+                <td>-55kg</td>
+                <td>Kisumu Karate Club</td>
+                <td>Kisumu</td>
+                <td><strong>1,780</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-3">3</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">TS</div>Ajuma Omondi
+                  </div>
+                </td>
+                <td>-68kg</td>
+                <td>City Fighters</td>
+                <td>Kisumu</td>
+                <td><strong>1,620</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">4</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">CU</div>Nasimiyu Wafula
+                  </div>
+                </td>
+                <td>-50kg</td>
+                <td>Homa Bay Dojo</td>
+                <td>Northern</td>
+                <td><strong>1,480</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">5</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">AN</div>Awuor Adhiambo
+                  </div>
+                </td>
+                <td>+68kg</td>
+                <td>Bungoma Warriors</td>
+                <td>Western</td>
+                <td><strong>1,350</strong></td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -240,13 +450,64 @@
         <div class="ranking-section">
           <table class="ranking-table">
             <thead>
-              <tr><th>Rank</th><th>Athlete</th><th>Category</th><th>Club</th><th>Province</th><th>Points</th></tr>
+              <tr>
+                <th>Rank</th>
+                <th>Athlete</th>
+                <th>Category</th>
+                <th>Club</th>
+                <th>Province</th>
+                <th>Points</th>
+              </tr>
             </thead>
             <tbody>
-              <tr><td><span class="rank rank-1">1</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">PH</div>Michael Chen</div></td><td>Kata Individual (M)</td><td>Western City Warriors</td><td>Western</td><td><strong>1,920</strong></td></tr>
-              <tr><td><span class="rank rank-2">2</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">MN</div>Marie Nelson</div></td><td>Kata Individual (W)</td><td>Capital City Karate Club</td><td>Capital City</td><td><strong>1,750</strong></td></tr>
-              <tr><td><span class="rank rank-3">3</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">RS</div>Robert Simon</div></td><td>Kata Individual (M)</td><td>Central City Karate Academy</td><td>Southern</td><td><strong>1,580</strong></td></tr>
-              <tr><td><span class="rank">4</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">VK</div>Victoria Kane</div></td><td>Kata Individual (W)</td><td>Coastal City Dojo</td><td>Northern</td><td><strong>1,420</strong></td></tr>
+              <tr>
+                <td><span class="rank rank-1">1</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">CO</div>Collines Otieno
+                  </div>
+                </td>
+                <td>Kata Individual (M)</td>
+                <td>Bungoma Warriors</td>
+                <td>Western</td>
+                <td><strong>1,920</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-2">2</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">MN</div>Nafula Wanyama
+                  </div>
+                </td>
+                <td>Kata Individual (W)</td>
+                <td>Kisumu Karate Club</td>
+                <td>Kisumu</td>
+                <td><strong>1,750</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-3">3</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">RS</div>Simiyu Mutua
+                  </div>
+                </td>
+                <td>Kata Individual (M)</td>
+                <td>Kakamega Karate Academy</td>
+                <td>Southern</td>
+                <td><strong>1,580</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">4</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">VK</div>Auma Opiyo
+                  </div>
+                </td>
+                <td>Kata Individual (W)</td>
+                <td>Homa Bay Dojo</td>
+                <td>Northern</td>
+                <td><strong>1,420</strong></td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -257,14 +518,76 @@
         <div class="ranking-section">
           <table class="ranking-table">
             <thead>
-              <tr><th>Rank</th><th>Athlete</th><th>Category</th><th>Club</th><th>Province</th><th>Points</th></tr>
+              <tr>
+                <th>Rank</th>
+                <th>Athlete</th>
+                <th>Category</th>
+                <th>Club</th>
+                <th>Province</th>
+                <th>Points</th>
+              </tr>
             </thead>
             <tbody>
-              <tr><td><span class="rank rank-1">1</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">AI</div>Alan Irving</div></td><td>Kumite -61kg (Jr)</td><td>Capital City Karate Club</td><td>Capital City</td><td><strong>980</strong></td></tr>
-              <tr><td><span class="rank rank-2">2</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">SU</div>Sandra Underwood</div></td><td>Kumite -53kg (Jr W)</td><td>City Fighters</td><td>Capital City</td><td><strong>920</strong></td></tr>
-              <tr><td><span class="rank rank-3">3</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">EH</div>Eric Harper</div></td><td>Kata (Jr)</td><td>Coastal City Dojo</td><td>Northern</td><td><strong>850</strong></td></tr>
-              <tr><td><span class="rank">4</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">PU</div>Patricia Underwood</div></td><td>Kumite -47kg (Jr W)</td><td>Central City Karate Academy</td><td>Southern</td><td><strong>780</strong></td></tr>
-              <tr><td><span class="rank">5</span></td><td><div class="athlete-name-cell"><div class="athlete-avatar">DM</div>Daniel Moore</div></td><td>Kumite -55kg (Jr)</td><td>United Karate</td><td>Eastern</td><td><strong>720</strong></td></tr>
+              <tr>
+                <td><span class="rank rank-1">1</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">AI</div>Omondi Junior
+                  </div>
+                </td>
+                <td>Kumite -61kg (Jr)</td>
+                <td>Kisumu Karate Club</td>
+                <td>Kisumu</td>
+                <td><strong>980</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-2">2</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">SU</div>Atieno Akinyi
+                  </div>
+                </td>
+                <td>Kumite -53kg (Jr W)</td>
+                <td>City Fighters</td>
+                <td>Kisumu</td>
+                <td><strong>920</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank rank-3">3</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">EH</div>Odongo Opiyo
+                  </div>
+                </td>
+                <td>Kata (Jr)</td>
+                <td>Homa Bay Dojo</td>
+                <td>Northern</td>
+                <td><strong>850</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">4</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">PU</div>Anyango Naliaka
+                  </div>
+                </td>
+                <td>Kumite -47kg (Jr W)</td>
+                <td>Kakamega Karate Academy</td>
+                <td>Southern</td>
+                <td><strong>780</strong></td>
+              </tr>
+              <tr>
+                <td><span class="rank">5</span></td>
+                <td>
+                  <div class="athlete-name-cell">
+                    <div class="athlete-avatar">DM</div>Kweyu Masinde
+                  </div>
+                </td>
+                <td>Kumite -55kg (Jr)</td>
+                <td>United Karate</td>
+                <td>Eastern</td>
+                <td><strong>720</strong></td>
+              </tr>
             </tbody>
           </table>
         </div>
@@ -279,13 +602,14 @@
       <div class="footer-grid">
         <div class="footer-about">
           <div class="logo">
-            <div class="logo-icon">MF</div>
+            <img src="images/Logo.jpeg" alt="LREB-KA Logo" class="logo-icon-img"
+              style="height: 85px; width: auto; border-radius: 0; object-fit: contain; margin-right: 15px;">
             <div class="logo-text">
-              <span class="name" style="color:#fff">MF</span>
-              <span class="subtitle">My Federation of Karate</span>
+              <span class="name" style="color:#fff">LREB-KA</span>
+              <span class="subtitle">Lake Region Economic Block-KA</span>
             </div>
           </div>
-          <p>The My Federation of Karate (MF) is the governing body for karate in Our Country.</p>
+          <p>The Lake Region Economic Block-KA (LREB-KA) is the governing body for karate in LREB Region.</p>
           <div class="footer-social">
             <a href="#" title="Facebook">📘</a>
             <a href="#" title="Instagram">📷</a>
@@ -315,14 +639,14 @@
         <div>
           <h4>Contact</h4>
           <div class="footer-links">
-            <a href="contact.html">📍 Capital City, Our Country</a>
+            <a href="contact.html">📍 Kisumu, LREB Region</a>
             <a href="mailto:danielvaati2805@gmail.com">📧 danielvaati2805@gmail.com</a>
             <a href="tel:+250788000000">📞 +254 743 909 457</a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 My Federation of Karate (MF). All Rights Reserved. </p>
+        <p>© 2026 Lake Region Economic Block-KA (LREB-KA). All Rights Reserved. </p>
       </div>
     </div>
   </footer>
@@ -330,4 +654,5 @@
   <button class="scroll-top" title="Back to top">↑</button>
   <script src="js/main.js"></script>
 </body>
+
 </html>

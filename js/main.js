@@ -1,5 +1,5 @@
 /* ============================================
-   MY FEDERATION OF KARATE - JavaScript
+   Lake Region Economic Block-KA - JavaScript
    ============================================ */
 
 document.addEventListener('DOMContentLoaded', function () {
@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', function () {
   // ---- Countdown Timer ----
   function updateCountdown() {
     // Next event: Kenya National Karate Championship 2026 - March 27, 2026
-    const eventDate = new Date('2026-03-27T09:00:00');
+    const eventDate = new Date('2026-09-28T09:00:00');
     const now = new Date();
     const diff = eventDate - now;
 
@@ -144,7 +144,7 @@ document.addEventListener('DOMContentLoaded', function () {
   const searchBtn = document.querySelector('.nav-search-btn');
   if (searchBtn) {
     searchBtn.addEventListener('click', function () {
-      const query = prompt('Search My Federation of Karate:');
+      const query = prompt('Search Lake Region Economic Block-KA:');
       if (query && query.trim()) {
         alert(`Search results for "${query}" - Feature coming soon!`);
       }
@@ -209,6 +209,23 @@ document.addEventListener('DOMContentLoaded', function () {
     }, { threshold: 0.3 });
 
     statsObserver.observe(statsSection);
+  }
+
+  // ---- Hero Slideshow ----
+  const slides = document.querySelectorAll('.heroSlide');
+  if (slides.length > 0) {
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+      
+      const video = slides[currentSlide].querySelector('video');
+      if (video) {
+        video.currentTime = 0;
+        video.play().catch(e => console.log(e));
+      }
+    }, 6000); // 6 seconds per slide
   }
 
 });

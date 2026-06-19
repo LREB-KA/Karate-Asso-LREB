@@ -1,27 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Clubs & Dojos - My Federation of Karate</title>
-  <meta name="description" content="Registered karate clubs and dojos across Our Country. Find a club near you.">
+  <title>Clubs & Dojos - Lake Region Economic Block-KA</title>
+  <meta name="description" content="Registered karate clubs and dojos across LREB Region. Find a club near you.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="images/Logo.jpeg">
 </head>
+
 <body>
 
   <!-- Top Bar -->
   <div class="top-bar">
     <div class="container">
       <div class="event-countdown">
-        <span class="event-name">🥋 National Karate Championship 2026 — Capital City, Our Country</span>
+        <span class="event-name">🥋 National Karate Championship 2026 — Kisumu, LREB Region</span>
         <div class="countdown-units">
-          <div class="countdown-unit"><span class="number" id="countdown-days">00</span><span class="label">Days</span></div>
-          <div class="countdown-unit"><span class="number" id="countdown-hours">00</span><span class="label">Hours</span></div>
-          <div class="countdown-unit"><span class="number" id="countdown-mins">00</span><span class="label">Mins</span></div>
-          <div class="countdown-unit"><span class="number" id="countdown-secs">00</span><span class="label">Secs</span></div>
+          <div class="countdown-unit"><span class="number" id="countdown-days">00</span><span class="label">Days</span>
+          </div>
+          <div class="countdown-unit"><span class="number" id="countdown-hours">00</span><span
+              class="label">Hours</span></div>
+          <div class="countdown-unit"><span class="number" id="countdown-mins">00</span><span class="label">Mins</span>
+          </div>
+          <div class="countdown-unit"><span class="number" id="countdown-secs">00</span><span class="label">Secs</span>
+          </div>
         </div>
       </div>
     </div>
@@ -32,10 +41,11 @@
     <div class="container">
       <nav class="nav-wrapper">
         <a href="index.html" class="logo">
-          <div class="logo-icon">MF</div>
+          <img src="images/Logo.jpeg" alt="LREB-KA Logo" class="logo-icon-img"
+            style="height: 85px; width: auto; border-radius: 0; object-fit: contain; margin-right: 15px;">
           <div class="logo-text">
-            <span class="name">MF</span>
-            <span class="subtitle">My Federation of Karate</span>
+            <span class="name">LREB-KA</span>
+            <span class="subtitle">Lake Region Economic Block-KA</span>
           </div>
         </a>
         <div class="nav-menu">
@@ -59,7 +69,22 @@
 
   <!-- Page Banner -->
   <section class="page-banner">
-    <div class="container">
+    <div class="heroSlider" style="background: none;">
+      <div class="heroSlide active">
+        <video src="images/clubs/ssstik.io_1781853969998.mp4" autoplay loop muted playsinline class="heroMedia"
+          style="object-position: center center !important;"></video>
+      </div>
+      <div class="heroSlide">
+        <img src="images/clubs/WhatsApp%20Image%202026-06-19%20at%2010.10.29%20AM.jpeg" class="heroMedia"
+          alt="Clubs Background">
+      </div>
+      <div class="heroSlide">
+        <video src="images/clubs/tikcdn_beubagah_com_2894ae86_6367_4282_82c1_064bb2bf47ff.mp4" autoplay loop muted
+          playsinline class="heroMedia" style="object-position: center center !important;"></video>
+      </div>
+    </div>
+    <div class="hero-overlay" style="z-index: 1;"></div>
+    <div class="container" style="position: relative; z-index: 2;">
       <h1>Clubs & Dojos</h1>
       <p class="breadcrumb"><a href="index.html">Home</a> / Clubs</p>
     </div>
@@ -70,13 +95,13 @@
     <div class="container">
       <div class="section-header fade-in">
         <h2>Registered Clubs</h2>
-        <p>32 MF-affiliated karate clubs across all provinces of Our Country</p>
+        <p>32 LREB-KA-affiliated karate clubs across all LREB counties of LREB Region</p>
       </div>
 
       <!-- Province Filter Tabs -->
       <div class="events-tabs">
         <button class="tab-btn active" data-tab="clubs-all">All Clubs</button>
-        <button class="tab-btn" data-tab="clubs-kigali">Capital City</button>
+        <button class="tab-btn" data-tab="clubs-kigali">Kisumu</button>
         <button class="tab-btn" data-tab="clubs-north">Northern</button>
         <button class="tab-btn" data-tab="clubs-south">Southern</button>
         <button class="tab-btn" data-tab="clubs-east">Eastern</button>
@@ -86,11 +111,11 @@
       <!-- All Clubs -->
       <div class="tab-content active" id="clubs-all">
         <div class="clubs-grid">
-          <!-- Capital City Clubs -->
+          <!-- Kisumu Clubs -->
           <div class="club-card fade-in">
-            <h3>🥋 Capital City Karate Club</h3>
+            <h3>🥋 Kisumu Karate Club</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Downtown, Capital City</span>
+              <span><span class="icon">📍</span> Downtown, Kisumu</span>
               <span><span class="icon">👤</span> Sensei James Taylor (5th Dan)</span>
               <span><span class="icon">👥</span> 85 Members</span>
               <span><span class="icon">📅</span> Founded: 1998</span>
@@ -102,7 +127,7 @@
           <div class="club-card fade-in">
             <h3>🥋 City Fighters Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Northside, Capital City</span>
+              <span><span class="icon">📍</span> Northside, Kisumu</span>
               <span><span class="icon">👤</span> Sensei Peter Hall (4th Dan)</span>
               <span><span class="icon">👥</span> 62 Members</span>
               <span><span class="icon">📅</span> Founded: 2005</span>
@@ -113,7 +138,7 @@
           <div class="club-card fade-in">
             <h3>🥋 Downtown Shotokan Dojo</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Downtown, Capital City</span>
+              <span><span class="icon">📍</span> Downtown, Kisumu</span>
               <span><span class="icon">👤</span> Sensei Albert Moore (4th Dan)</span>
               <span><span class="icon">👥</span> 45 Members</span>
               <span><span class="icon">📅</span> Founded: 2002</span>
@@ -124,7 +149,7 @@
           <div class="club-card fade-in">
             <h3>🥋 Southside Karate Academy</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Southside, Capital City</span>
+              <span><span class="icon">📍</span> Southside, Kisumu</span>
               <span><span class="icon">👤</span> Sensei Claude Martin (3rd Dan)</span>
               <span><span class="icon">👥</span> 38 Members</span>
               <span><span class="icon">📅</span> Founded: 2010</span>
@@ -134,9 +159,9 @@
 
           <!-- Coast Region -->
           <div class="club-card fade-in">
-            <h3>🥋 Coastal City Dojo</h3>
+            <h3>🥋 Homa Bay Dojo</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Coastal City, Coast Region</span>
+              <span><span class="icon">📍</span> Homa Bay, Coast Region</span>
               <span><span class="icon">👤</span> Sensei Frank Nelson (4th Dan)</span>
               <span><span class="icon">👥</span> 55 Members</span>
               <span><span class="icon">📅</span> Founded: 2001</span>
@@ -169,13 +194,13 @@
 
           <!-- Rift Valley Region -->
           <div class="club-card fade-in">
-            <h3>🥋 Central City Karate Academy</h3>
+            <h3>🥋 Kakamega Karate Academy</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Central City, Rift Valley Region</span>
+              <span><span class="icon">📍</span> Kakamega, Rift Valley Region</span>
               <span><span class="icon">👤</span> Sensei Daniel Blake (4th Dan)</span>
               <span><span class="icon">👥</span> 48 Members</span>
               <span><span class="icon">📅</span> Founded: 2003</span>
-              <span><span class="icon">🏆</span> Top women's program in Our Country</span>
+              <span><span class="icon">🏆</span> Top women's program in LREB Region</span>
               <span><span class="icon">📞</span> +1 555 300 001</span>
             </div>
           </div>
@@ -195,7 +220,7 @@
           <div class="club-card fade-in">
             <h3>🥋 United Karate Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Eastern Town, Eastern Region</span>
+              <span><span class="icon">📍</span> Busia, Eastern Region</span>
               <span><span class="icon">👤</span> Sensei Emmanuel King (3rd Dan)</span>
               <span><span class="icon">👥</span> 35 Members</span>
               <span><span class="icon">📅</span> Founded: 2009</span>
@@ -206,7 +231,7 @@
           <div class="club-card fade-in">
             <h3>🥋 Eastern Lions Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Eastern Town, Eastern Region</span>
+              <span><span class="icon">📍</span> Busia, Eastern Region</span>
               <span><span class="icon">👤</span> Sensei Alexis Ndagijimana (3rd Dan)</span>
               <span><span class="icon">👥</span> 25 Members</span>
               <span><span class="icon">📅</span> Founded: 2014</span>
@@ -216,9 +241,9 @@
 
           <!-- Western Region -->
           <div class="club-card fade-in">
-            <h3>🥋 Western City Warriors Karate</h3>
+            <h3>🥋 Bungoma Warriors Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Western City, Western Region</span>
+              <span><span class="icon">📍</span> Bungoma, Western Region</span>
               <span><span class="icon">👤</span> Sensei Michael Chen (4th Dan)</span>
               <span><span class="icon">👥</span> 42 Members</span>
               <span><span class="icon">📅</span> Founded: 2006</span>
@@ -251,13 +276,13 @@
         </div>
       </div>
 
-      <!-- Capital City Only -->
+      <!-- Kisumu Only -->
       <div class="tab-content" id="clubs-kigali">
         <div class="clubs-grid">
           <div class="club-card fade-in">
-            <h3>🥋 Capital City Karate Club</h3>
+            <h3>🥋 Kisumu Karate Club</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Downtown, Capital City</span>
+              <span><span class="icon">📍</span> Downtown, Kisumu</span>
               <span><span class="icon">👤</span> Sensei James Taylor (5th Dan)</span>
               <span><span class="icon">👥</span> 85 Members</span>
               <span><span class="icon">🏆</span> 2025 National Champions</span>
@@ -266,7 +291,7 @@
           <div class="club-card fade-in">
             <h3>🥋 City Fighters Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Northside, Capital City</span>
+              <span><span class="icon">📍</span> Northside, Kisumu</span>
               <span><span class="icon">👤</span> Sensei Peter Hall (4th Dan)</span>
               <span><span class="icon">👥</span> 62 Members</span>
             </div>
@@ -274,7 +299,7 @@
           <div class="club-card fade-in">
             <h3>🥋 Downtown Shotokan Dojo</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Downtown, Capital City</span>
+              <span><span class="icon">📍</span> Downtown, Kisumu</span>
               <span><span class="icon">👤</span> Sensei Albert Moore (4th Dan)</span>
               <span><span class="icon">👥</span> 45 Members</span>
             </div>
@@ -282,7 +307,7 @@
           <div class="club-card fade-in">
             <h3>🥋 Southside Karate Academy</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Southside, Capital City</span>
+              <span><span class="icon">📍</span> Southside, Kisumu</span>
               <span><span class="icon">👤</span> Sensei Claude Martin (3rd Dan)</span>
               <span><span class="icon">👥</span> 38 Members</span>
             </div>
@@ -294,9 +319,9 @@
       <div class="tab-content" id="clubs-north">
         <div class="clubs-grid">
           <div class="club-card fade-in">
-            <h3>🥋 Coastal City Dojo</h3>
+            <h3>🥋 Homa Bay Dojo</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Coastal City, Coast Region</span>
+              <span><span class="icon">📍</span> Homa Bay, Coast Region</span>
               <span><span class="icon">👤</span> Sensei Frank Nelson (4th Dan)</span>
               <span><span class="icon">👥</span> 55 Members</span>
             </div>
@@ -324,9 +349,9 @@
       <div class="tab-content" id="clubs-south">
         <div class="clubs-grid">
           <div class="club-card fade-in">
-            <h3>🥋 Central City Karate Academy</h3>
+            <h3>🥋 Kakamega Karate Academy</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Central City, Rift Valley Region</span>
+              <span><span class="icon">📍</span> Kakamega, Rift Valley Region</span>
               <span><span class="icon">👤</span> Sensei Daniel Blake (4th Dan)</span>
               <span><span class="icon">👥</span> 48 Members</span>
             </div>
@@ -348,7 +373,7 @@
           <div class="club-card fade-in">
             <h3>🥋 United Karate Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Eastern Town, Eastern Region</span>
+              <span><span class="icon">📍</span> Busia, Eastern Region</span>
               <span><span class="icon">👤</span> Sensei Emmanuel King (3rd Dan)</span>
               <span><span class="icon">👥</span> 35 Members</span>
             </div>
@@ -356,7 +381,7 @@
           <div class="club-card fade-in">
             <h3>🥋 Eastern Lions Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Eastern Town, Eastern Region</span>
+              <span><span class="icon">📍</span> Busia, Eastern Region</span>
               <span><span class="icon">👤</span> Sensei Alexis Ndagijimana (3rd Dan)</span>
               <span><span class="icon">👥</span> 25 Members</span>
             </div>
@@ -368,9 +393,9 @@
       <div class="tab-content" id="clubs-west">
         <div class="clubs-grid">
           <div class="club-card fade-in">
-            <h3>🥋 Western City Warriors Karate</h3>
+            <h3>🥋 Bungoma Warriors Karate</h3>
             <div class="club-card-info">
-              <span><span class="icon">📍</span> Western City, Western Region</span>
+              <span><span class="icon">📍</span> Bungoma, Western Region</span>
               <span><span class="icon">👤</span> Sensei Michael Chen (4th Dan)</span>
               <span><span class="icon">👥</span> 42 Members</span>
             </div>
@@ -402,10 +427,11 @@
     <div class="container">
       <div class="section-header fade-in">
         <h2>Want to Register Your Club?</h2>
-        <p>Become an affiliated MF club and access national competitions, coaching programs, and official grading examinations.</p>
+        <p>Become an affiliated LREB-KA club and access national competitions, coaching programs, and official grading
+          examinations.</p>
       </div>
       <div style="text-align: center;">
-        <a href="contact.html" class="btn btn-secondary">Contact MF →</a>
+        <a href="contact.html" class="btn btn-secondary">Contact LREB-KA →</a>
       </div>
     </div>
   </section>
@@ -416,13 +442,14 @@
       <div class="footer-grid">
         <div class="footer-about">
           <div class="logo">
-            <div class="logo-icon">MF</div>
+            <img src="images/Logo.jpeg" alt="LREB-KA Logo" class="logo-icon-img"
+              style="height: 85px; width: auto; border-radius: 0; object-fit: contain; margin-right: 15px;">
             <div class="logo-text">
-              <span class="name" style="color:#fff">MF</span>
-              <span class="subtitle">My Federation of Karate</span>
+              <span class="name" style="color:#fff">LREB-KA</span>
+              <span class="subtitle">Lake Region Economic Block-KA</span>
             </div>
           </div>
-          <p>The My Federation of Karate (MF) is the governing body for karate in Our Country.</p>
+          <p>The Lake Region Economic Block-KA (LREB-KA) is the governing body for karate in LREB Region.</p>
           <div class="footer-social">
             <a href="#" title="Facebook">📘</a>
             <a href="#" title="Instagram">📷</a>
@@ -452,14 +479,14 @@
         <div>
           <h4>Contact</h4>
           <div class="footer-links">
-            <a href="contact.html">📍 Capital City, Our Country</a>
+            <a href="contact.html">📍 Kisumu, LREB Region</a>
             <a href="mailto:danielvaati2805@gmail.com">📧 danielvaati2805@gmail.com</a>
             <a href="tel:+250788000000">📞 +254 743 909 457</a>
           </div>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>© 2026 My Federation of Karate (MF). All Rights Reserved. </p>
+        <p>© 2026 Lake Region Economic Block-KA (LREB-KA). All Rights Reserved. </p>
       </div>
     </div>
   </footer>
@@ -467,4 +494,5 @@
   <button class="scroll-top" title="Back to top">↑</button>
   <script src="js/main.js"></script>
 </body>
+
 </html>

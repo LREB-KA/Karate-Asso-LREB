@@ -1,6 +1,6 @@
-# 🥋 Kenya Karate Federation (KKF) - Official Website
+# 🥋 Lake Region Economic Block-KA (LREB-KA) - Official Website
 
-The official website of the **Fédération Kenyaise de Karaté (KKF)**, built with pure HTML, CSS, and JavaScript. Designed to mirror the professional look and feel of the [World Karate Federation (WKF)](https://www.wkf.net/) website.
+The official website of the **Fédération Kenyaise de Karaté (LREB-KA)**, built with pure HTML, CSS, and JavaScript. Designed to mirror the professional look and feel of the [World Karate Federation (WKF)](https://www.wkf.net/) website.
 
 ## 🌐 Live Site
 
@@ -11,12 +11,12 @@ Hosted on GitHub Pages: `https://yourusername.github.io/kenya-karate-federation/
 | Page | File | Description |
 |------|------|-------------|
 | **Home** | `index.html` | Hero section, countdown timer, latest news, upcoming events, national rankings preview, stats, partners |
-| **Association** | `association.html` | About KKF, governance/leadership, commissions, affiliations (WKF, UFAK, NOCK), history timeline |
+| **Association** | `association.html` | About LREB-KA, governance/leadership, commissions, affiliations (WKF, UFAK, NOCK), history timeline |
 | **Events** | `events.html` | Upcoming events, past events with results, 2026 competition calendar (tabbed interface) |
 | **Athletes** | `athletes.html` | Featured athlete profiles, full national rankings (Kumite Men/Women, Kata, Junior - tabbed) |
 | **Clubs** | `clubs.html` | 14+ registered clubs across all 5 provinces, filterable by province (tabbed) |
 | **News** | `news.html` | News articles with images, dates, and summaries |
-| **Contact** | `contact.html` | Contact form, KKF office details, FAQ section |
+| **Contact** | `contact.html` | Contact form, LREB-KA office details, FAQ section |
 
 ## ✨ Features
 
@@ -37,7 +37,7 @@ Hosted on GitHub Pages: `https://yourusername.github.io/kenya-karate-federation/
    cd kenya-karate-federation
    git init
    git add .
-   git commit -m "Initial commit - KKF website"
+   git commit -m "Initial commit - LREB-KA website"
    git branch -M main
    git remote add origin https://github.com/YOUR_USERNAME/kenya-karate-federation.git
    git push -u origin main
@@ -56,7 +56,7 @@ Hosted on GitHub Pages: `https://yourusername.github.io/kenya-karate-federation/
 ```
 kenya-karate-federation/
 ├── index.html          # Homepage
-├── association.html    # About KKF
+├── association.html    # About LREB-KA
 ├── events.html         # Events & Championships
 ├── athletes.html       # Athletes & Rankings
 ├── clubs.html          # Clubs & Dojos
@@ -74,7 +74,7 @@ kenya-karate-federation/
 
 - **Colors**: Edit CSS variables in `css/style.css` under `:root`
 - **Content**: Edit the HTML files directly to update text, names, dates
-- **Images**: Replace Unsplash URLs with actual KKF photos
+- **Images**: Replace Unsplash URLs with actual LREB-KA photos
 - **Countdown**: Edit the event date in `js/main.js` (line ~10)
 
 ## 📋 Technology
@@ -86,4 +86,4 @@ kenya-karate-federation/
 
 ## 📄 License
 
-© 2026 Kenya Karate Federation (KKF). All rights reserved.
+© 2026 Lake Region Economic Block-KA (LREB-KA). All rights reserved.
